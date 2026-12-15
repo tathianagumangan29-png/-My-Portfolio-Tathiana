@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Bio Page</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION MENU -->
+    <nav id="top">
+
+        <div class="logo" onclick="showPage('home')">✿ Bio</div>
+
+        <div class="nav-links">
+            <a href="#home" onclick="showPage('home', event)">Home</a>
+            <a href="#hire" onclick="showPage('hire', event)">Hire me</a>
+            <a href="#learn" onclick="showPage('learn', event)">Learn More</a>
+            <a href="#multimedia" onclick="showPage('multimedia', event)">Multimedia</a>
+            <a href="#trends" onclick="showPage('trends', event)">New Trends</a>
+            <button class="nav-btn" id="modeToggle" onclick="toggleMode()">🌙 Night Mode</button>
+        </div>
+
+    </nav>
+
+    <!-- =================================
+         HOME PAGE
+    ================================= -->
+    <section id="home" class="page-section active">
+
+        <div class="container">
+
+            <!-- Left Profile Card -->
+            <div class="card-left">
+
+                <div class="greeting" id="greeting">Good day!</div>
+
+                <div class="profile-pic">
+                    <img src="profile.jpg" alt="Tathiana T Gumangan">
+                </div>
+
+                <h2>Hi! I'm Tathiana T Gumangan <span class="heart">♥</span></h2>
+
+                <p>
+                    Hi! Hello! Welcome! My name is Tathina T. Gumangan.
+                    I am 19 years old and currently living here in
+                    General Trias, Caite. I am a student at AISAT College
+                    Dasmariñas, a Second Year College student, and studying
+                    Bachelor of Science in Computer Science.
+                </p>
+
+                <div class="time-display" id="time"></div>
+
+            </div>
+
+            <!-- Right Content Column -->
+            <div class="grid-right">
+
+                <!-- Education -->
+                <div class="card full-width">
+                    <h3>🎓 Education</h3>
+                    <p>
+                        <strong>College:</strong> AISAT College Dasmariñas (2025 – Present)<br>
+                        <strong>Senior High:</strong> Notre Dame of Trece Martires, Cavite (2023 – 2025)<br>
+                        <strong>Junior High:</strong> Luis Aguado National High School, Trece Martires, Cavite (2019 – 2023)<br>
+                        <strong>Elementary:</strong> Macanaya Elementary School, Aparri Cagayan (2013 – 2019)
+                    </p>
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                </div>
+
+                <!-- =================================
+                     SLIDING CARDS
+                     Hobbies / Goals / Achievements
+                ================================= -->
+                <div class="slider full-width">
+
+                    <!-- HOBBIES -->
+                    <div class="slider-card active-slider" id="slider0">
+
+                        <div class="slider-head">
+                            <span class="slider-icon">🎨</span>
+                            <h3>Hobbies</h3>
+                        </div>
+
+                        <div class="slider-body">
+                            <ul>
+                                <li>Playing Sports and Instruments</li>
+                                <li>Reading and Writing Stories</li>
+                                <li>Watching Movies And Listening to Musics</li>
+                                <li>Going to Spontaneous Galas</li>
+                            </ul>
+                        </div>
+
+                    </div>
+
+                    <!-- GOALS -->
+                    <div class="slider-card" id="slider1">
+
+                        <div class="slider-head">
+                            <span class="slider-icon">🎯</span>
+                            <h3>Goals</h3>
+                        </div>
+
+                        <div class="slider-body">
+                            <p>
+                                I want to Finish studying as much as possible to help my
+                                family, and so i can give my parents the life that they
+                                want and deserve to have. I want to have a purpose in life
+                                and live the best out of it. I want to take my family around
+                                the world. That's the only thing i want to do, live the life
+                                to the fullest and fulfill our dreams together.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- ACHIEVEMENTS -->
+                    <div class="slider-card" id="slider2">
+
+                        <div class="slider-head">
+                            <span class="slider-icon">🏆</span>
+                            <h3>Achievements</h3>
+                        </div>
+
+                        <div class="slider-body">
+                            <ul>
+                                <li>I Graduate in Elementary with 2 medals and a honor of leadership award, i also joined The Alamang Festival and we secured the champion award.</li>
+                                <li>At High School i joined The Track and Field sports to compe and got in to the division 3rd place.</li>
+                                <li>I Graduated in Highschool with honors and i am part of the Softball Team(ND) and Sepak Takraw Girls Team(STEM). I got recognize as one of the most active player of the Notre Dame of Trece Martires, Cavite.</li>
+                            </ul>
+                        </div>
+
+                    </div>
+
+                    <!-- SLIDER CONTROLS -->
+                    <div class="slider-controls">
+
+                        <button class="page-btn" onclick="nextCard(-1)">← Back</button>
+
+                        <div class="slider-dots">
+                            <button class="active" onclick="goToCard(0)" aria-label="Hobbies"></button>
+                            <button onclick="goToCard(1)" aria-label="Goals"></button>
+                            <button onclick="goToCard(2)" aria-label="Achievements"></button>
+                        </div>
+
+                        <button class="page-btn" onclick="nextCard(1)">Next →</button>
+
+                    </div>
+
+                    <div class="slider-label" id="sliderLabel">Showing: Hobbies</div>
+
+                </div>
+
+                <!-- Contact -->
+                <div class="card full-width">
+                    <h3>✉️ Interested?</h3>
+                    <p>
+                        <strong>Email:</strong> <a href="mailto:tathianagumangan29@gmail.com">tathianagumangan29@gmail.com</a><br>
+                        <strong>Phone Number:</strong> <a href="tel:09639901043">09639901043</a><br>
+                        <strong>Facebook/IG:</strong> Tathiana Gumangan / @lovietahie
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="page-nav">
+            <button class="page-btn" onclick="showPage('hire')">Next → Hire Me</button>
+        </div>
+
+    </section>
+
+    <!-- =================================
+         HIRE ME PAGE
+    ================================= -->
+    <section id="hire" class="page-section">
+
+        <div class="container">
+
+            <!-- Left Card -->
+            <div class="card-left">
+
+                <div class="greeting">💼 Hire Me</div>
+
+                <div class="profile-pic">
+                    <span class="initials">💼</span>
+                </div>
+
+                <h2>Let's Work Together <span class="heart">♥</span></h2>
+
+                <p>
+                    I'm open to freelance work, school projects, and
+                    collaborations. Whether it is a simple website, a
+                    write-up, or event support, I would love to hear
+                    from you and give you the best of my skills.
+                </p>
+
+                <div class="time-display">Open for projects &amp; internships</div>
+
+            </div>
+
+            <!-- Right Content Grid -->
+            <div class="grid-right">
+
+                <div class="card">
+                    <h3>🛠️ Skills I Offer</h3>
+                    <ul>
+                        <li>Frontend basics — HTML, CSS &amp; JavaScript</li>
+                        <li>Content writing and storytelling</li>
+                        <li>Presentations and documentation</li>
+                        <li>Event organizing and sports coordination</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>📋 Services</h3>
+                    <ul>
+                        <li>Simple personal websites</li>
+                        <li>Portfolio and landing page setup</li>
+                        <li>Article and story writing</li>
+                        <li>Event hosting and photo documentation</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🕒 Availability</h3>
+                    <p>
+                        Available for school projects, freelance tasks and
+                        weekend work. I can commit to a few hours a day and
+                        always deliver clean, well documented output.
+                    </p>
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>📨 Contact Me</h3>
+                    <p>
+                        <strong>Email:</strong> <a href="mailto:tathianagumangan29@gmail.com">tathianagumangan29@gmail.com</a><br>
+                        <strong>Phone:</strong> <a href="tel:09639901043">09639901043</a><br>
+                        <strong>FB/IG:</strong> Tathiana Gumangan / @lovietahie
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="page-nav">
+            <button class="page-btn" onclick="showPage('home')">← Back to Home</button>
+            <button class="page-btn" onclick="showPage('learn')">Next → Learn More</button>
+        </div>
+
+    </section>
+
+    <!-- =================================
+         LEARN MORE PAGE
+    ================================= -->
+    <section id="learn" class="page-section">
+
+        <div class="container">
+
+            <!-- Left Card -->
+            <div class="card-left">
+
+                <div class="greeting">📚 Learn More</div>
+
+                <div class="profile-pic">
+                    <span class="initials">📚</span>
+                </div>
+
+                <h2>What I'm Learning <span class="heart">♥</span></h2>
+
+                <p>
+                    Every semester I pick up new skills. Here is a peek at
+                    what I am studying in college, what I am practicing on
+                    my own, and what I want to learn next.
+                </p>
+
+                <div class="time-display">Always learning, always growing</div>
+
+            </div>
+
+            <!-- Right Content Grid -->
+            <div class="grid-right">
+
+                <div class="card">
+                    <h3>💻 Tech Skills</h3>
+                    <ul>
+                        <li>HTML &amp; CSS — building this bio page</li>
+                        <li>JavaScript basics — interactivity and logic</li>
+                        <li>Python — fundamentals for Computer Science</li>
+                        <li>Databases and SQL — learning the basics</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>📖 Current Courses</h3>
+                    <p>
+                        <strong>Program:</strong> BS Computer Science, 2nd Year<br>
+                        <strong>Focus:</strong> Programming, Logic &amp; Algorithms<br>
+                        <strong>Studying now:</strong> Web Development and UI Design
+                    </p>
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>🌱 Personal Growth</h3>
+                    <p>
+                        I am also learning to be a better communicator and
+                        leader — from leading teams in school sports to
+                        organizing events and programs with my classmates.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>🏅 Recognition</h3>
+                    <ul>
+                        <li>Leadership Award — Macanaya Elementary School</li>
+                        <li>Honor Graduate — Notre Dame of Trece Martires</li>
+                        <li>Softball and Sepak Takraw team member</li>
+                        <li>Champion — Alamang Festival</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="page-nav">
+            <button class="page-btn" onclick="showPage('hire')">← Hire Me</button>
+            <button class="page-btn" onclick="showPage('multimedia')">Next → Multimedia</button>
+        </div>
+
+    </section>
+
+    <!-- =================================
+         MULTIMEDIA PAGE
+    ================================= -->
+    <section id="multimedia" class="page-section">
+
+        <div class="container">
+
+            <!-- Left Card -->
+            <div class="card-left">
+
+                <div class="greeting">🎬 Multimedia</div>
+
+                <div class="profile-pic">
+                    <span class="initials">🎬</span>
+                </div>
+
+                <h2>Gallery &amp; Multimedia <span class="heart">♥</span></h2>
+
+                <p>
+                    A collection of photos, videos and projects I have made —
+                    from school events and sports to the websites I have been
+                    building and the stories I have written.
+                </p>
+
+                <div class="time-display">Photos · Videos · Projects</div>
+
+            </div>
+
+            <!-- Right Content Grid -->
+            <div class="grid-right">
+
+                <div class="card full-width">
+                    <h3>🖼️ Gallery</h3>
+                    <div class="gallery">
+
+                        <!-- To use a real photo, replace the span with:
+                             <img src="photo1.jpg" alt="Gallery photo">
+                        -->
+                        <div class="gallery-item">
+                            <span>🏫</span>
+                            <p>School Life</p>
+                        </div>
+
+                        <div class="gallery-item">
+                            <span>⚽</span>
+                            <p>Sports</p>
+                        </div>
+
+                        <div class="gallery-item">
+                            <span>🏅</span>
+                            <p>Awards</p>
+                        </div>
+
+                        <div class="gallery-item">
+                            <span>🎓</span>
+                            <p>Graduation</p>
+                        </div>
+
+                        <div class="gallery-item">
+                            <span>💻</span>
+                            <p>Projects</p>
+                        </div>
+
+                        <div class="gallery-item">
+                            <span>✍️</span>
+                            <p>Writing</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>🎥 Videos</h3>
+                    <ul>
+                        <li>Event walkthroughs and recaps</li>
+                        <li>Sports practice and game highlights</li>
+                        <li>Screen recordings of my coding projects</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>🛠️ Projects</h3>
+                    <ul>
+                        <li>This personal bio page</li>
+                        <li>Simple landing pages for school orgs</li>
+                        <li>Short stories and blog drafts</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="page-nav">
+            <button class="page-btn" onclick="showPage('learn')">← Learn More</button>
+            <button class="page-btn" onclick="showPage('trends')">Next → New Trends</button>
+        </div>
+
+    </section>
+
+    <!-- =================================
+         NEW TRENDS PAGE
+    ================================= -->
+    <section id="trends" class="page-section">
+
+        <div class="container">
+
+            <!-- Left Card -->
+            <div class="card-left">
+
+                <div class="greeting">🚀 New Trends</div>
+
+                <div class="profile-pic">
+                    <span class="initials">🚀</span>
+                </div>
+
+                <h2>What's New Out There <span class="heart">♥</span></h2>
+
+                <p>
+                    The world of technology moves fast. These are the trends
+                    I am watching, learning, and excited to try out in my
+                    own projects as a Computer Science student.
+                </p>
+
+                <div class="time-display">Tracking what matters</div>
+
+            </div>
+
+            <!-- Right Content Grid -->
+            <div class="grid-right">
+
+                <div class="card">
+                    <h3>🤖 Artificial Intelligence</h3>
+                    <p>
+                        AI tools are changing how we code, design and learn.
+                        I want to use them as helpers for my own work — for
+                        brainstorming, debugging, and building things faster.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>🌐 The Modern Web</h3>
+                    <p>
+                        Responsive layouts, smooth animations and mobile-first
+                        design are now the standard. This page is already built
+                        that way, and I am learning to push it further.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>☁️ Cloud &amp; DevOps Basics</h3>
+                    <p>
+                        Everything is moving to the cloud. I am starting to
+                        learn how websites are hosted, how code is versioned,
+                        and how projects are deployed for real users.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>🎮 Immersive Tech</h3>
+                    <p>
+                        From game engines to VR and AR, immersive technology is
+                        becoming part of everyday media. It is a goal of mine to
+                        build something interactive and visual one day.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="page-nav">
+            <button class="page-btn" onclick="showPage('multimedia')">← Multimedia</button>
+            <button class="page-btn" onclick="showPage('home')">Back to Home</button>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Tathiana T Gumangan — My Bio Page</p>
+    </footer>
+
+    <!-- JAVASCRIPT FILE -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
